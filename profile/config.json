@@ -1,0 +1,137 @@
+{
+  "username": "phanquocloc",
+  "name": "LOC PHAN",
+  "role": "Software Developer",
+  "location": "Viet Nam",
+  "avatar": {
+    "path": "avatar.jpg",
+    "crop": {
+      "left": 0.07,
+      "top": 0.07,
+      "size": 0.86
+    }
+  },
+  "about": [
+    {
+      "date": "2026-11",
+      "message": "feat(focusmix): built FocusMix (focusmix.id.vn) — a lightweight, ad-free ambient sound mixer web app with a built-in Pomodoro timer, instrumental Lo-fi radio, and fullscreen Zen Mode for one-click deep focus."
+    },
+    {
+      "date": "2026-08",
+      "message": "feat(beniispeak): built BeniiSpeak (com.beniispeak.app) — an interactive early reading and speaking app designed to help young kids practice pronunciation and literacy."
+    },
+    {
+      "date": "2026-05",
+      "message": "feat(medinote): built MediNote (com.medinote.app) — a personal health and medication tracking app for logging prescriptions, reminders, and medical notes."
+    },
+    {
+      "date": "2026-02",
+      "message": "feat(chamtarot): built Chạm Tarot: Tín Hiệu Vũ Trụ (com.chamtarot.app) — a daily tarot reading app with Yes/No questions, emotional journaling, and aesthetic story sharing."
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "siPython" },
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "Dart", "icon": "siDart" },
+    { "name": "C", "icon": "siC" },
+    { "name": "SQL", "icon": "custom:sql" },
+    { "name": "Flutter", "icon": "siFlutter" },
+    { "name": "FastAPI", "icon": "siFastapi" },
+    { "name": "PyQt6", "icon": "siQt" },
+    { "name": "HTML/CSS", "icon": "siHtml5" },
+    { "name": "GitHub", "icon": "siGithub" },
+    { "name": "Cloudflare", "icon": "siCloudflare" },
+    { "name": "Vercel", "icon": "siVercel" },
+    { "name": "SQLite", "icon": "siSqlite" }
+  ],
+  "projects": [
+    {
+      "id": "focusmix",
+      "name": "FocusMix",
+      "linkLabel": "focusmix.id.vn",
+      "url": "https://focusmix.id.vn",
+      "description": "A lightweight ambient sound mixer web app with shareable soundscape presets, a Pomodoro timer, and Zen Mode for deep focus.",
+      "language": "TypeScript / JavaScript",
+      "languageColor": "#3178C6",
+      "tags": ["#web-app", "#audio", "#productivity"]
+    },
+    {
+      "id": "chamtarot",
+      "name": "Chạm Tarot: Tín Hiệu Vũ Trụ",
+      "linkLabel": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.chamtarot.app&authuser=1",
+      "description": "A daily tarot reading mobile app featuring Yes/No questions, emotional journaling, and aesthetic story sharing.",
+      "language": "Dart / TypeScript / Kotlin",
+      "languageColor": "#00B4AB",
+      "tags": ["#mobile-app", "#tarot", "#journaling"]
+    },
+    {
+      "id": "beniispeak",
+      "name": "BeniiSpeak",
+      "linkLabel": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.beniispeak.app&authuser=1",
+      "description": "An interactive early reading and speaking app designed to help young kids practice pronunciation and literacy.",
+      "language": "Dart / TypeScript / Kotlin",
+      "languageColor": "#00B4AB",
+      "tags": ["#mobile-app", "#edtech", "#kids"]
+    },
+    {
+      "id": "medinote",
+      "name": "MediNote",
+      "linkLabel": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.medinote.app&authuser=1",
+      "description": "A personal health and medication tracking app for organizing prescriptions, reminders, and medical notes.",
+      "language": "Dart / TypeScript / Kotlin",
+      "languageColor": "#00B4AB",
+      "tags": ["#mobile-app", "#healthtech", "#productivity"]
+    }
+  ],
+  "links": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@supermanloc2089",
+      "url": "https://www.instagram.com/supermanloc2089/",
+      "icon": "siInstagram"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "phanquocloc",
+      "url": "https://github.com/phanquocloc",
+      "icon": "siGithub"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "locpn",
+      "url": "https://www.linkedin.com/in/locpn-undefined-99b708453/",
+      "icon": "custom:linkedin"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "thinhloclinh@gmail.com",
+      "url": "mailto:thinhloclinh@gmail.com",
+      "icon": "custom:email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
