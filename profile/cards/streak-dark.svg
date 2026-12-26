@@ -76,7 +76,7 @@ text {
   
   <rect x="34" y="25" width="12" height="12" rx="3" fill="#E1141A"/>
   <text x="56" y="36" class="t-main" font-size="16" font-weight="700">CONTRIBUTIONS &amp; STREAK</text>
-  <text x="1246" y="36" text-anchor="end" class="t-sec" font-size="12">Dec 21, 2025 – Dec 25, 2026</text>
+  <text x="1246" y="36" text-anchor="end" class="t-sec" font-size="12">Dec 21, 2025 – Dec 26, 2026</text>
   <line x1="34" y1="52" x2="1246" y2="52" stroke="#2E1A1C" stroke-width="1"/>
 
   <!-- Contribution calendar -->
@@ -464,6 +464,7 @@ text {
     <rect class="c-sq" x="842" y="142.5" width="12.2" height="12.2" rx="2.8" fill="#24100F" style="animation-delay:1.352s"/>
     <rect class="c-sq" x="842" y="158" width="12.2" height="12.2" rx="2.8" fill="#24100F" style="animation-delay:1.352s"/>
     <rect class="c-sq" x="842" y="173.5" width="12.2" height="12.2" rx="2.8" fill="#24100F" style="animation-delay:1.352s"/>
+    <rect class="c-sq" x="842" y="189" width="12.2" height="12.2" rx="2.8" fill="#24100F" style="animation-delay:1.352s"/>
     <rect class="s-sq" x="795.5" y="127" width="12.2" height="12.2" rx="2.8" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.3" style="animation-delay:1.850s"/>
     <rect class="s-sq" x="795.5" y="142.5" width="12.2" height="12.2" rx="2.8" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.3" style="animation-delay:1.910s"/>
   </g>
@@ -479,7 +480,7 @@ text {
   <g class="st-box" style="animation-delay:0.4s">
     <rect x="886" y="72" width="360" height="60" rx="10" fill="#24100F" fill-opacity="0.4" stroke="#2E1A1C" stroke-width="1.2"/>
     <text x="906" y="96" class="t-sec" font-size="11.5" font-weight="700">TOTAL CONTRIBUTIONS</text>
-    <text x="906" y="118" class="t-sec" font-size="11.5">Dec 21 – Dec 25</text>
+    <text x="906" y="118" class="t-sec" font-size="11.5">Dec 21 – Dec 26</text>
     <text x="1226" y="112" text-anchor="end" class="t-main" font-size="24" font-weight="700">28</text>
   </g>
 
